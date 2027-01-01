@@ -1,6 +1,6 @@
 module noita-savegame-tool
 
-go 1.18
+go 1.25.0
 
 require github.com/rivo/tview v0.0.0-20220916081518-2e69b7385a37
 
@@ -12,5 +12,5 @@ require (
 	github.com/rivo/uniseg v0.4.2 // indirect
 	golang.org/x/sys v0.1.0 // indirect
 	golang.org/x/term v0.0.0-20210220032956-6a3ed077a48d // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
